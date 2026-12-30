@@ -15,7 +15,7 @@ A Bash automation toolkit for deploying and maintaining Pangolin Community Editi
 ## Quick start
 
 ```bash
-git clone https://forgejo.3311972.xyz/secdevlowe/pangolin-vps-birth-n-nurture.git
+git clone https://github.com/seccdevlowe/pangolin-vps-automagical.git
 cd pangolin-vps-birth-n-nurture
 cp .env.pangolin.example .env
 chmod 600 .env
@@ -51,7 +51,7 @@ sudo ./scripts/restore.sh                 # choose a backup and restore (destruc
 sudo ./scripts/uninstall.sh               # guarded; does not delete data unless explicitly requested
 ```
 
-`update.sh` follows Pangolin's documented safe pattern: stop Compose, copy the complete installation directory, pull the image versions already specified by the Compose file, and start the stack. It does **not** silently change image tags to `latest`. To upgrade versions, use Pangolin's documented version-update procedure or update tags in the Compose/config files deliberately before running this script. Pangolin runs migrations at startup; downgrade is not guaranteed safe.
+`update.sh` follows Pangolin's documented safe pattern: stop Compose, copy the complete installation directory, pull the image versions already specified by the Compose file, and start the stack.
 
 ## CrowdSec
 
