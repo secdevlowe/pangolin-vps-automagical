@@ -72,18 +72,6 @@ For disaster recovery, copy backups off-host and encrypt them. A local backup on
 - Avoid unreviewed image-tag changes. Pangolin migrations can make downgrades impossible.
 - Run scripts as root via `sudo`; scripts refuse unsafe paths and unexpected install directories.
 
-## Tests
-
-```bash
-./tests/run.sh
-```
-
-Tests use Bash and do not contact the network or modify a real Pangolin deployment. Run ShellCheck if installed:
-
-```bash
-shellcheck scripts/*.sh tests/*.sh
-```
-
 ## Official references
 
 - [Pangolin quick install](https://docs.pangolin.net/self-host/quick-install)
